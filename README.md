@@ -3,7 +3,7 @@
 Data analyst project on 16 weeks of orders for a 10-minute grocery app. Night delivery (00:00 to 04:00 IST) launched on 28 September 2026 with a free-delivery experiment.
 
 **Live dashboard:** https://zippto-night-owl-hhwvbnz3borrysdpfcazpa.streamlit.app/
-**Report and CFO memo:** https://docs.google.com/document/d/1G7cJnNgfWtDhVxwI2Bi3qdYjhws9WiOTWh5aY0Bb1ZE/edit?usp=sharing
+**Report and CFO memo:** https://docs.google.com/document/d/1QEAAPWPD4WOeErWxdqdpzTfN0CzZqpa7GsqBN7bHef4/edit?usp=sharing
 
 ## Findings
 
